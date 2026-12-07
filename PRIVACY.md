@@ -1,6 +1,6 @@
 # Dablijha privacy policy
 
-Last updated: 7 December 2026 (direct connections between players)
+Last updated: 7 December 2026 (friends; direct connections between players)
 
 Dablijha is a desktop game for dubbing film scenes with friends. It has no server of its own and no user accounts of its own.
 
@@ -23,6 +23,10 @@ When you are in a room, the other players in that room see your display name, yo
 ## Voice recordings and chat
 
 The lines you record, the scenes and the room chat go only to the players in your room, encrypted. When it can, the game connects your computer straight to each player's computer (so scenes arrive at the speed of your internet); otherwise they go through public relay servers that cannot read them. A direct connection means the players in your room can see your computer's internet address, as in most online games. To find that address the game asks a public STUN server (Google or Cloudflare), which sees the address but nothing of the game. Recordings are kept on the computers of the players in the room; a video is saved only when you choose to save it.
+
+## Friends
+
+The game makes a friend ID for you on your own computer (from a key that never leaves it). While the game is open it stays connected to the same public relay servers, so friend requests and invites can reach you. A friend request carries your display name, colour and picture; only somebody who knows your ID can read it. Between friends, "I am online", "I am in a room" and invites (with the room code) are encrypted so that only the two of you can read them. Your friend list is saved only on your computer. Nothing is kept on any server: requests and invites only arrive while both games are open.
 
 ## No tracking
 
@@ -51,6 +55,7 @@ Questions: open an issue at https://github.com/vnd8/dablijha/issues
 - اللاعبين اللي معك في الغرفة يشوفون اسمك وصورتك ومستواك ونوع الدخول. رقم حسابك ما يوصلهم.
 - التسجيلات الصوتية والمشاهد والشات تروح بس للاعبين اللي في غرفتك، ومشفّرة بحيث ما أحد غيرهم يقدر يقراها.
 - إذا أمكن، اللعبة توصل جهازك بأجهزة اللاعبين مباشرة عشان المشاهد توصل بسرعة نتك، وهذا يخلي اللي في غرفتك يشوفون عنوان نتك (مثل أغلب ألعاب الأونلاين). ولمعرفة هالعنوان تسأل سيرفر عام من قوقل أو كلاودفلير، وهو يشوف العنوان بس وما يشوف شي من اللعبة.
+- **الأصدقاء:** اللعبة تسوي لك رقم صديق على جهازك. وهي مفتوحة تبقى متصلة بنفس السيرفرات العامة عشان توصلك الطلبات والدعوات. طلب الصداقة فيه اسمك ولونك وصورتك، وما يقراه إلا اللي يعرف رقمك. وبين الأصدقاء، "متصل" و"داخل غرفة" والدعوات (مع رمز الغرفة) مشفّرة ما يقراها إلا أنتم الاثنين. قائمة أصدقائك تنحفظ على جهازك بس، وما ينحفظ شي على أي سيرفر.
 - ما فيه إعلانات ولا تتبّع، وما نبيع ولا نشارك أي شي.
 - تقدر تمسح بياناتك بتسجيل الخروج من اللعبة أو بحذفها، وتشيل صلاحية اللعبة من إعدادات حسابك في ديسكورد أو قوقل.
 
