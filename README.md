@@ -1,6 +1,6 @@
 # Dablijha - دبلجها
 
-Dub film scenes with friends, online: open a room, share the 6-digit code, pick your characters, record your lines and watch the result together.
+Dub film scenes with friends, online: open a room, share the 10-character room code, pick your characters, record your lines and watch the result together.
 
 ## Download and install (Windows 10 / 11)
 
@@ -11,11 +11,13 @@ Dub film scenes with friends, online: open a room, share the 6-digit code, pick 
 
 The game updates itself: a new version is downloaded in the background and installed the next time the game starts.
 
+Signing in with Discord or Google is optional. See the [privacy policy](PRIVACY.md).
+
 <div dir="rtl">
 
 ## التنزيل والتثبيت (ويندوز 10 / 11)
 
-دبلجوا مشاهد الأفلام مع أصحابكم أونلاين: افتح غرفة، أرسل الكود المكوّن من 6 أرقام، اختاروا الشخصيات، سجّلوا جملكم وشاهدوا النتيجة مع بعض.
+دبلجوا مشاهد الأفلام مع أصحابكم أونلاين: افتح غرفة، أرسل رمز الغرفة المكوّن من ١٠ خانات، اختاروا الشخصيات، سجّلوا جملكم وشاهدوا النتيجة مع بعض.
 
 1. افتح صفحة [آخر إصدار](https://github.com/vnd8/dablijha/releases/latest).
 2. من قسم **Assets** نزّل الملف `Dablijha-Setup-x.y.z.exe`.
@@ -23,5 +25,7 @@ The game updates itself: a new version is downloaded in the background and insta
 4. اللعبة تتثبّت لحسابك في ويندوز فقط (بدون صلاحيات المسؤول) وتفتح لحالها.
 
 اللعبة تحدّث نفسها: الإصدار الجديد ينزل في الخلفية ويتثبّت عند تشغيل اللعبة مرة ثانية.
+
+الدخول بديسكورد أو قوقل اختياري. اقرأ [سياسة الخصوصية](PRIVACY.md).
 
 </div>
