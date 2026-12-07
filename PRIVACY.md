@@ -1,6 +1,6 @@
 # Dablijha privacy policy
 
-Last updated: 7 December 2026
+Last updated: 7 December 2026 (direct connections between players)
 
 Dablijha is a desktop game for dubbing film scenes with friends. It has no server of its own and no user accounts of its own.
 
@@ -22,7 +22,7 @@ When you are in a room, the other players in that room see your display name, yo
 
 ## Voice recordings and chat
 
-The lines you record and the room chat go only to the players in your room, end-to-end encrypted, through public relay servers that cannot read them. Recordings are kept on the computers of the players in the room; a video is saved only when you choose to save it.
+The lines you record, the scenes and the room chat go only to the players in your room, encrypted. When it can, the game connects your computer straight to each player's computer (so scenes arrive at the speed of your internet); otherwise they go through public relay servers that cannot read them. A direct connection means the players in your room can see your computer's internet address, as in most online games. To find that address the game asks a public STUN server (Google or Cloudflare), which sees the address but nothing of the game. Recordings are kept on the computers of the players in the room; a video is saved only when you choose to save it.
 
 ## No tracking
 
@@ -49,7 +49,8 @@ Questions: open an issue at https://github.com/vnd8/dablijha/issues
 - اللعبة تاخذ بس: اسمك، صورتك، ورقم حسابك. وتنحفظ على جهازك أنت فقط.
 - ما تاخذ إيميلك ولا أصحابك ولا ملفاتك، وما تنشر شي باسمك.
 - اللاعبين اللي معك في الغرفة يشوفون اسمك وصورتك ومستواك ونوع الدخول. رقم حسابك ما يوصلهم.
-- التسجيلات الصوتية والشات تروح بس للاعبين اللي في غرفتك، ومشفّرة بحيث ما أحد غيرهم يقدر يقراها.
+- التسجيلات الصوتية والمشاهد والشات تروح بس للاعبين اللي في غرفتك، ومشفّرة بحيث ما أحد غيرهم يقدر يقراها.
+- إذا أمكن، اللعبة توصل جهازك بأجهزة اللاعبين مباشرة عشان المشاهد توصل بسرعة نتك، وهذا يخلي اللي في غرفتك يشوفون عنوان نتك (مثل أغلب ألعاب الأونلاين). ولمعرفة هالعنوان تسأل سيرفر عام من قوقل أو كلاودفلير، وهو يشوف العنوان بس وما يشوف شي من اللعبة.
 - ما فيه إعلانات ولا تتبّع، وما نبيع ولا نشارك أي شي.
 - تقدر تمسح بياناتك بتسجيل الخروج من اللعبة أو بحذفها، وتشيل صلاحية اللعبة من إعدادات حسابك في ديسكورد أو قوقل.
 
